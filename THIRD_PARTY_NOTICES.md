@@ -46,3 +46,5 @@ SOFTWARE.
 formats, units and code meanings of `src/lambda.js` and `src/i18n.js` come
 from this manual. No text of it is reproduced; the names of the codes are our
 own translations.
+
+Lambda and its logo are trademarks of LAMBDA Wärmepumpen GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by LAMBDA Wärmepumpen GmbH.

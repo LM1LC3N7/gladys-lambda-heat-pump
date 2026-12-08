@@ -189,3 +189,4 @@ Handoff document: what is done, what was decided, what comes next.
   > =5.1.0`; no `keywords`nor`countries` (store fields left out on purpose).
 - **Trusted network**: Modbus has no authentication; said in the manifest,
   the docs and the README.
+- 2026-12-08 — Logo: permitted; media kit linked from https://www.lambda-wp.com/services/downloads/ (https://www.lambda-wp.com/fileadmin/userdaten/docs/downloads/media_kit/RGB_LAMBDA_Logo_v1.png, 5906x1772, copied as is to assets/logo.png; the kit states no usage rules); https://www.lambda-wp.com/impressum/ only asks to get permission before reusing site content, no clause aimed at logos or marks; holder read in the Impressum: LAMBDA Wärmepumpen GmbH.

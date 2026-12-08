@@ -151,3 +151,5 @@ and its outcome logged. It is sent within 10 s of the click, or not at all.
   "No request", commands allowed) and another Modbus client.
 - No solar module, no energy index, no PV surplus nor buffer requests (they
   must be written regularly and drive the heat pump directly).
+
+Lambda and its logo are trademarks of LAMBDA Wärmepumpen GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by LAMBDA Wärmepumpen GmbH.

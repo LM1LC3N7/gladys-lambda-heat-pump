@@ -164,3 +164,5 @@ d'autres est alors acceptée et son résultat journalisé. Elle part dans les
 - Pas de module solaire, pas d'index d'énergie, pas de demandes de surplus
   photovoltaïque ni du tampon (elles doivent être réécrites régulièrement et
   pilotent directement la pompe à chaleur).
+
+Lambda et son logo sont des marques de LAMBDA Wärmepumpen GmbH. Cette intégration est non officielle, sans lien avec LAMBDA Wärmepumpen GmbH ni approuvée par LAMBDA Wärmepumpen GmbH.

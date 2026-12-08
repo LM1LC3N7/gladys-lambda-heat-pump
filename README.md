@@ -41,3 +41,5 @@ Register map from the manufacturer's manual ("Modbus-Protokoll 1.0"),
 checked against [lambda_heat_pumps](https://github.com/GuidoJeuken-6512/lambda_heat_pumps)
 (MIT): see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Licensed under
 the Apache License 2.0 ([LICENSE](LICENSE)).
+
+Lambda and its logo are trademarks of LAMBDA Wärmepumpen GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by LAMBDA Wärmepumpen GmbH.
